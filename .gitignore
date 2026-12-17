@@ -1,0 +1,8 @@
+*.out
+*.vcd
+obj_dir/
+__pycache__/
+.DS_Store
+.Xil/
+*.jou
+*.log
